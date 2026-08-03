@@ -1,16 +1,32 @@
 using UnityEngine;
+using DTIO;
 
-public class DoorBehavior : MonoBehaviour
+public class DoorBehavior : MonoBehaviour, IInteractable
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private bool opened;
+    private Animator myAnim;
+
+    private void Start()
     {
-        
+        myAnim = GetComponent<Animator>();
     }
 
-    // Update is called once per frame
-    void Update()
+    public void OnInteract()
     {
-        
+        opened = !opened;
+        if (opened)
+            Open();
+        else if (!opened)
+            Close();
+    }
+
+    private void Open()
+    {
+        myAnim.SetTrigger("Open");
+    }
+
+    private void Close()
+    {
+        myAnim.SetTrigger("Close");
     }
 }
