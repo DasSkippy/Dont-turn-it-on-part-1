@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class PlayerController : MonoBehaviour
 {
+    public bool freeze;
+
     CharacterController myController;
 
     public GameObject myCamera;
@@ -39,7 +41,7 @@ public class PlayerController : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (!gamePaused)
+        if (!gamePaused && !freeze)
         {
             Gravity();
             MyInput();

@@ -16,6 +16,8 @@ public class CameraController : MonoBehaviour
 
     CameraHolder cameraHolder;
 
+    public bool freeze;
+
     private void Start()
     {
         Cursor.lockState = CursorLockMode.Locked;
@@ -24,7 +26,7 @@ public class CameraController : MonoBehaviour
 
     private void Update()
     {
-        if (!gamePaused)
+        if (!gamePaused && !freeze)
         {
             Vector2 mouseDelta = Mouse.current.delta.ReadValue();
 
