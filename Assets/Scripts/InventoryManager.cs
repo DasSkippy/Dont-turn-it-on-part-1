@@ -34,6 +34,7 @@ public class InventoryManager : MonoBehaviour
 
     private void OpenInventory()
     {
+        opened = true;
         director.Play();
 
         if (director.playableGraph.IsValid())
@@ -45,8 +46,9 @@ public class InventoryManager : MonoBehaviour
         Cursor.visible = true;
     }
 
-    private void CloseInventory()
+    public void CloseInventory()
     {
+        opened = false;
         director.Play();
 
         if (director.playableGraph.IsValid())

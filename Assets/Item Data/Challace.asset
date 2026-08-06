@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 0}
+  m_Name: Challace
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemName: challace
+  itemTitle: Challace
+  handPrefab: {fileID: 7747030910217960670, guid: 2770337542c084e42bfec2726ee911d9, type: 3}
+  inventoryPrefab: {fileID: 5555389296968814673, guid: 051bb50f63f03cc4093bf726d812b14b, type: 3}
+  pickupPrefab: {fileID: 1185284303409022644, guid: d7cfb673b8a88a8419b9a8ca748a61a8, type: 3}

@@ -22,6 +22,10 @@ public class InventoryHover : MonoBehaviour
                 currentCollider = hit.collider;
                 Activate(currentCollider);
             }
+            if (Mouse.current.leftButton.wasPressedThisFrame)
+            {
+                OnItemClicked(hit.collider);
+            }
         }
         else
         {
@@ -35,13 +39,19 @@ public class InventoryHover : MonoBehaviour
 
     private void Deactivate(Collider collider)
     {
-        collider.GetComponentInParent<Outline>().enabled = false;
+        collider.GetComponent<Outline>().enabled = false;
         collider.GetComponentInParent<Animator>()?.SetTrigger("Deactivate");
     }
 
     private void Activate(Collider collider)
     {
-        collider.GetComponentInParent<Outline>().enabled = true;
+        collider.GetComponent<Outline>().enabled = true;
         collider.GetComponentInParent<Animator>()?.SetTrigger("Activate");
+    }
+
+    private void OnItemClicked(Collider collider)
+    {
+        FindFirstObjectByType<InventoryManager>().CloseInventory();
+        Inventory.Instance.PlaceInHand(collider.GetComponentInParent<Slot>().itemData, collider.GetComponentInParent<Slot>().index);
     }
 }
