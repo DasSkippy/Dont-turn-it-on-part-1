@@ -11,7 +11,9 @@ public enum MyColor
     Blue,
     Purple,
     White,
-    Black
+    Black,
+    Salmon,
+    Dark_Gray
 }
 
 public class TitleManager : MonoBehaviour
@@ -142,7 +144,7 @@ public class TitleManager : MonoBehaviour
         return color;
     }
 
-    private Color GetColor(MyColor color)
+    public Color GetColor(MyColor color)
     {
         switch (color)
         {
@@ -169,6 +171,12 @@ public class TitleManager : MonoBehaviour
 
             case MyColor.Black:
                 return HexToColor("#383838");
+
+            case MyColor.Salmon:
+                return HexToColor("#FF7573");
+
+            case MyColor.Dark_Gray:
+                return HexToColor("#767676");
 
             default:
                 return Color.white;

@@ -59,6 +59,7 @@ public class Inventory : MonoBehaviour
                     items[i] = itemData;
                     isFull = CheckFull();
                     Debug.Log(items[i]);
+                    PlaceInHand(itemData, i);
                     UpdateInv3D();
                     break;
                 }
@@ -126,6 +127,7 @@ public class Inventory : MonoBehaviour
     {
         RemoveFromHand();
         Instantiate(itemData.handPrefab, handPos);
+        //handPos.GetComponent<Animation>().Play();
         itemInHandIndex = index;
         itemInHand = true;
         handItemData = itemData;

@@ -21,6 +21,12 @@ public class GameManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.C))
+            ChatManager.Instance.Tellraw("Sean", "Whatup bruh!!!", MyColor.Salmon);
+    }
+
     private void Start()
     {
         controller = FindFirstObjectByType<PlayerController>();
