@@ -1,11 +1,19 @@
 using UnityEngine;
 
-public class PrisonerBehavior : MonoBehaviour
+public class NPCBehavior : MonoBehaviour
 {
     public Transform triggerTransform;
     public LayerMask playerLayer;
+    public Transform player;
 
     private BoxCollider interactionBox;
+    private bool initialTrigger;
+
+    public bool facePlayer;
+    public string name;
+    [TextArea]
+    public string message;
+    public MyColor color;
 
     private void Start()
     {
@@ -21,9 +29,18 @@ public class PrisonerBehavior : MonoBehaviour
             playerLayer
         );
 
-        if (playerInside)
+        if (playerInside && !initialTrigger)
         {
-            Debug.Log("Player is inside!");
+            ChatManager.Instance.Tellraw(name, message, color);
+            initialTrigger = true;
         }
+
+        if (facePlayer)
+            FacePlayer();
+    }
+
+    private void FacePlayer()
+    {
+        transform.LookAt(player);
     }
 }

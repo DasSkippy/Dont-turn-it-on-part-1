@@ -47,7 +47,7 @@ public class GameManager : MonoBehaviour
 
     public void CheckArrow()
     {
-        if (correctArrows == 7)
+        if (correctArrows == 6)
             FinishArrow();
     }
 
