@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 6273846408792427014}
   - component: {fileID: 7844466532028876837}
   - component: {fileID: 6208439609114175754}
-  - component: {fileID: 2579032340076116071}
+  - component: {fileID: 4703921946457999537}
   m_Layer: 0
   m_Name: arrow
   m_TagString: Untagged
@@ -100,9 +100,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 732bea45b74e5754a9e292d59fa30298, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  turnState: 0
+  targetState: 0
   turnDuration: 0.12
---- !u!64 &2579032340076116071
-MeshCollider:
+--- !u!65 &4703921946457999537
+BoxCollider:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -119,10 +121,9 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: -5495902117074765545, guid: efbc8303e413344438079c4d5c8c64c4, type: 3}
+  serializedVersion: 3
+  m_Size: {x: 1.6047345, y: 0.27350268, z: 1.42}
+  m_Center: {x: 0.0032077145, y: 0.18465, z: -0.000000029802326}
 --- !u!1 &9028503885888392394
 GameObject:
   m_ObjectHideFlags: 0
@@ -189,8 +190,8 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -5927777490082026958, guid: 0b78027b542cfe14c9d5d6872a7e5006, type: 3}
-  - {fileID: -4519566759856914585, guid: 0b78027b542cfe14c9d5d6872a7e5006, type: 3}
+  - {fileID: 2100000, guid: 158e9687d0b59304fa93171de68c61b1, type: 2}
+  - {fileID: 2100000, guid: 661aa6207a91bbf4db1d60f6dfc9c914, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0

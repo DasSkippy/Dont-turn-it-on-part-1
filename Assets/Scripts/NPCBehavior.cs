@@ -4,7 +4,7 @@ public class NPCBehavior : MonoBehaviour
 {
     public Transform triggerTransform;
     public LayerMask playerLayer;
-    public Transform player;
+    private Transform player;
 
     private BoxCollider interactionBox;
     private bool initialTrigger;
@@ -18,6 +18,7 @@ public class NPCBehavior : MonoBehaviour
     private void Start()
     {
         interactionBox = triggerTransform.GetComponent<BoxCollider>();
+        player = GameObject.Find("Player").transform;
     }
 
     private void Update()

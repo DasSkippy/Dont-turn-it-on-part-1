@@ -4,6 +4,7 @@ using DTIO;
 public class DoorBehavior : MonoBehaviour, IInteractable
 {
     private bool opened;
+    public bool locked;
     private Animator myAnim;
 
     private void Start()
@@ -13,6 +14,11 @@ public class DoorBehavior : MonoBehaviour, IInteractable
 
     public void OnInteract()
     {
+        if (locked)
+        {
+            Locked();
+            return;
+        }
         opened = !opened;
         if (opened)
             Open();
@@ -28,5 +34,10 @@ public class DoorBehavior : MonoBehaviour, IInteractable
     private void Close()
     {
         myAnim.SetTrigger("Close");
+    }
+
+    private void Locked()
+    {
+        myAnim.Play("door locked", 0, 0f);
     }
 }
