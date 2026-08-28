@@ -1934,8 +1934,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -2921,8 +2929,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -3982,8 +3998,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -7808,8 +7832,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -9083,8 +9115,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -12194,8 +12234,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -22794,8 +22842,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -23974,8 +24030,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6714879432888143162, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -24608,8 +24672,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -25849,8 +25921,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -26143,8 +26223,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -26801,8 +26889,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -27036,8 +27132,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -27187,8 +27291,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -31218,8 +31330,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -35193,8 +35313,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -35267,8 +35395,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -38696,8 +38832,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -40214,8 +40358,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6714879432888143162, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_LocalRotation.w
@@ -47258,8 +47410,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -47416,8 +47576,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -48007,8 +48175,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -51637,8 +51813,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -51987,8 +52171,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -56978,8 +57170,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -57918,8 +58118,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -58408,8 +58616,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -59552,8 +59768,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -59631,8 +59855,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -60431,8 +60663,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -60970,8 +61210,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -69744,8 +69992,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -71201,8 +71457,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -74529,8 +74793,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -75571,8 +75843,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -79910,8 +80190,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -80583,8 +80871,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -81035,8 +81331,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -81976,8 +82280,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -86366,8 +86678,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -87278,8 +87598,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -88528,8 +88856,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -88814,8 +89150,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -89209,8 +89553,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -89656,8 +90008,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -89814,8 +90174,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -90427,8 +90795,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -90668,8 +91044,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
@@ -92372,8 +92756,16 @@ PrefabInstance:
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
-      propertyPath: m_Shadows.m_Type
+      propertyPath: m_Lightmapping
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_ShadowRadius
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5491606978119369604, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
+      propertyPath: m_Shadows.m_Type
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7114815784034260956, guid: 6bbe8527c3c222047a0ba5ff34ea442e, type: 3}
       propertyPath: m_Name
