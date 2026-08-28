@@ -267,6 +267,7 @@ GameObject:
   - component: {fileID: 3885427735950615146}
   - component: {fileID: 4719453622422630780}
   - component: {fileID: 2294155501909183188}
+  - component: {fileID: 2353296945692563643}
   m_Layer: 8
   m_Name: Spot Light
   m_TagString: Untagged
@@ -282,13 +283,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6912783563871432494}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.965926, y: -0.0000007428751, z: 0.000008501033, w: 0.2588186}
-  m_LocalPosition: {x: 0, y: 0.176, z: 0.193}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: -0.479, z: 0.63}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 2131445714833121506}
-  m_LocalEulerAnglesHint: {x: -150, y: 0.0010070801, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!108 &5491606978119369604
 Light:
   m_ObjectHideFlags: 0
@@ -298,10 +299,10 @@ Light:
   m_GameObject: {fileID: 6912783563871432494}
   m_Enabled: 1
   serializedVersion: 11
-  m_Type: 0
-  m_Color: {r: 1, g: 0.8639638, b: 0.6462264, a: 1}
-  m_Intensity: 1.5
-  m_Range: 15
+  m_Type: 2
+  m_Color: {r: 1, g: 0.87697345, b: 0.6650944, a: 1}
+  m_Intensity: 2
+  m_Range: 6
   m_SpotAngle: 110
   m_InnerSpotAngle: 65
   m_CookieSize: 10
@@ -342,7 +343,7 @@ Light:
   m_Lightmapping: 1
   m_LightShadowCasterMode: 0
   m_AreaSize: {x: 1, y: 1}
-  m_BounceIntensity: 2.08
+  m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
   m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
@@ -368,7 +369,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_Version: 3
   m_UsePipelineSettings: 1
-  m_AdditionalLightsShadowResolutionTier: 2
+  m_AdditionalLightsShadowResolutionTier: 1
   m_LightLayerMask: 1
   m_RenderingLayers: 1
   m_CustomShadowLayers: 0
@@ -400,6 +401,28 @@ MonoBehaviour:
   stayOffChance: 0.15
   maxStayOffTime: 2
 --- !u!114 &2294155501909183188
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6912783563871432494}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13ff1a5f69a3ca64e8026da95b3cae89, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  minWait: 3
+  maxWait: 10
+  minFlickers: 2
+  maxFlickers: 8
+  minOffTime: 0.03
+  maxOffTime: 0.12
+  minOnTime: 0.02
+  maxOnTime: 0.08
+  stayOffChance: 0.15
+  maxStayOffTime: 2
+--- !u!114 &2353296945692563643
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

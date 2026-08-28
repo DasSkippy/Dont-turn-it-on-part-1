@@ -15,5 +15,5 @@ MonoBehaviour:
   itemName: apple
   itemTitle: Apple
   handPrefab: {fileID: 1362041219407688088, guid: 78a1c1632afbc834586546bb6801048b, type: 3}
-  inventoryPrefab: {fileID: 7651194819475557069, guid: b3958d02d3f902148bedaf55ede1ad78, type: 3}
+  inventoryPrefab: {fileID: 2794354054944224804, guid: 0c9551e4df333e74c9d3d885f6c30d9f, type: 3}
   pickupPrefab: {fileID: 7330976248125016307, guid: 85f1ca7082e143144aa599af8c182861, type: 3}

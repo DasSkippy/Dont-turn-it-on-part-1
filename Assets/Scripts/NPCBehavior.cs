@@ -1,13 +1,14 @@
 using UnityEngine;
+using UnityEngine.UI;
 
 public class NPCBehavior : MonoBehaviour
 {
-    public Transform triggerTransform;
-    public LayerMask playerLayer;
     private Transform player;
+    private Transform camera;
+    private Quaternion startPos;
 
-    private BoxCollider interactionBox;
-    private bool initialTrigger;
+    int mask;
+    public float maxDistance;
 
     public bool facePlayer;
     public string name;
@@ -15,33 +16,62 @@ public class NPCBehavior : MonoBehaviour
     public string message;
     public MyColor color;
 
+    private bool interactable;
+
     private void Start()
     {
-        interactionBox = triggerTransform.GetComponent<BoxCollider>();
+        startPos = transform.rotation;
+        mask = ~LayerMask.GetMask("Player");
         player = GameObject.Find("Player").transform;
+        camera = GameObject.Find("Main Camera").transform;
     }
 
     private void Update()
     {
-        bool playerInside = Physics.CheckBox(
-            interactionBox.bounds.center,
-            interactionBox.bounds.extents,
-            interactionBox.transform.rotation,
-            playerLayer
-        );
-
-        if (playerInside && !initialTrigger)
+        if (Physics.Raycast(camera.position, camera.forward, out RaycastHit hit, maxDistance, mask))
         {
-            ChatManager.Instance.Tellraw(name, message, color);
-            initialTrigger = true;
+            if (hit.collider.gameObject == this.gameObject)
+            {
+                Highlight();
+            }
+            else
+                DeHighlight();
         }
+        else
+            DeHighlight();
 
         if (facePlayer)
             FacePlayer();
+
+        if (Input.GetKeyDown(KeyCode.E) && interactable)
+            Interact();
     }
 
     private void FacePlayer()
     {
-        transform.LookAt(player);
+        Vector3 targetPosition = player.position;
+        targetPosition.y = transform.position.y;
+
+        transform.LookAt(targetPosition);
+    }
+
+    private void Highlight()
+    {
+        GetComponent<Outline>().enabled = true;
+        facePlayer = true;
+        interactable = true;
+    }
+
+    private void DeHighlight()
+    {
+        GetComponent<Outline>().enabled = false;
+        facePlayer = false;
+        transform.rotation = startPos;
+        interactable = false;
+    }
+
+    private void Interact()
+    {
+        ChatManager.Instance.Tellraw(name, message, color);
     }
 }
