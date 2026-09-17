@@ -22,6 +22,9 @@ public class ArrowBehavior : MonoBehaviour, IInteractable
 
     private void TurnArrow()
     {
+        if (isTurning)
+            return;
+
         turnState++;
         if (turnState == 8)
             turnState = 0;

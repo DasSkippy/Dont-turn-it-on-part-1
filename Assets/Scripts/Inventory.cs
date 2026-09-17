@@ -30,14 +30,7 @@ public class Inventory : MonoBehaviour
 
     private void Awake()
     {
-        if (Instance != null && Instance != this)
-        {
-            Destroy(gameObject);
-            return;
-        }
-
         Instance = this;
-        DontDestroyOnLoad(gameObject);
     }
 
     private void Update()
@@ -150,7 +143,9 @@ public class Inventory : MonoBehaviour
             return;
 
         GameObject drop = Instantiate(handItemData.pickupPrefab, dropPos.position, dropPos.rotation);
-        drop.GetComponent<Rigidbody>().AddForce(dropPos.forward * throwForce, ForceMode.Impulse);
+        Rigidbody dropRigidbody = drop.GetComponent<Rigidbody>();
+        if (dropRigidbody != null)
+            dropRigidbody.AddForce(dropPos.forward * throwForce, ForceMode.Impulse);
         RemoveItem(itemInHandIndex);
         RemoveFromHand();
     }

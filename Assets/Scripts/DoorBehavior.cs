@@ -29,6 +29,7 @@ public class DoorBehavior : MonoBehaviour, IInteractable
     private void Open()
     {
         myAnim.SetTrigger("Open");
+        print("open");
     }
 
     private void Close()
@@ -39,5 +40,6 @@ public class DoorBehavior : MonoBehaviour, IInteractable
     private void Locked()
     {
         myAnim.Play("door locked", 0, 0f);
+        print("locked");
     }
 }

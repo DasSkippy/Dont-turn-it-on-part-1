@@ -13,7 +13,7 @@ public class Raycast : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyBindings.Interact))
         {
             Cast();
         }

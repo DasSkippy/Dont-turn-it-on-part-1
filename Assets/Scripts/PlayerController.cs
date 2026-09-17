@@ -30,11 +30,19 @@ public class PlayerController : MonoBehaviour
 
     public bool canCrouch = true, canSprint = true, canJump = true;
 
+    private float standHeight;
+    private Vector3 standCenter;
+    private Vector3 standCameraLocalPos;
+
     // Start is called before the first frame update
     void Start()
     {
         myController = GetComponent<CharacterController>();
 
+        standHeight = myController.height;
+        standCenter = myController.center;
+        if (myCamera != null)
+            standCameraLocalPos = myCamera.transform.localPosition;
     }
 
 
@@ -45,24 +53,24 @@ public class PlayerController : MonoBehaviour
         {
             Gravity();
             MyInput();
-            if (Input.GetButtonDown("Jump") && isGrounded && canJump)
+            if (Input.GetKeyDown(KeyBindings.Jump) && isGrounded && canJump)
             {
                 Jump();
             }
 
             //Check if Sprinting
-            if (Input.GetKeyDown(KeyCode.LeftShift) && canSprint)
+            if (Input.GetKeyDown(KeyBindings.Sprint) && canSprint)
                 isSprinting = true;
-            else if (Input.GetKeyUp(KeyCode.LeftShift) && canSprint)
+            else if (Input.GetKeyUp(KeyBindings.Sprint) && canSprint)
                 isSprinting = false;
 
             //Check if Crouching
-            if (Input.GetKeyDown(KeyCode.LeftControl) && canCrouch)
+            if (Input.GetKeyDown(KeyBindings.Crouch) && canCrouch)
             {
                 isCrouching = true;
                 Crouch();
             }
-            else if (Input.GetKeyUp(KeyCode.LeftControl) && canCrouch)
+            else if (Input.GetKeyUp(KeyBindings.Crouch) && canCrouch)
             {
                 isCrouching = false;
                 Crouch();
@@ -72,16 +80,25 @@ public class PlayerController : MonoBehaviour
 
     private void Crouch()
     {
-        Vector3 currentScale = transform.localScale;
+        float crouchHeight = standHeight / 2f;
+        float heightDelta = standHeight - crouchHeight;
+
         if (isCrouching)
         {
-            currentScale.y /= 2;
+            myController.height = crouchHeight;
+            myController.center = standCenter - new Vector3(0f, heightDelta / 2f, 0f);
+
+            if (myCamera != null)
+                myCamera.transform.localPosition = standCameraLocalPos - new Vector3(0f, heightDelta / 2f, 0f);
         }
-        else if (!isCrouching)
+        else
         {
-            currentScale.y *= 2;
+            myController.height = standHeight;
+            myController.center = standCenter;
+
+            if (myCamera != null)
+                myCamera.transform.localPosition = standCameraLocalPos;
         }
-        transform.localScale = currentScale;
     }
 
     private void Jump()
@@ -109,6 +126,7 @@ public class PlayerController : MonoBehaviour
         float z = Input.GetAxis("Vertical");
 
         Vector3 move = transform.right * x + transform.forward * z;
+        move = Vector3.ClampMagnitude(move, 1f);
 
         if (move.magnitude == 0f)
         {

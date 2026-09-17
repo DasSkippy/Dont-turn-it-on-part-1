@@ -22,11 +22,14 @@ public class CameraController : MonoBehaviour
     {
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        sensX = PlayerPrefs.GetFloat("SensX", sensX);
+        sensY = PlayerPrefs.GetFloat("SensY", sensY);
     }
 
     private void Update()
     {
-        if (!gamePaused && !freeze)
+        if (!gamePaused && !freeze && orientation != null)
         {
             Vector2 mouseDelta = Mouse.current.delta.ReadValue();
 
